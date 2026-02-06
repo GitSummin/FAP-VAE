@@ -1,0 +1,14 @@
+numpy==2.2.6
+scipy==1.14.1
+pandas==2.3.0
+matplotlib==3.9.2
+tqdm==4.67.1
+pillow==11.0.0
+opencv-python==4.12.0.88
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+scikit-learn==1.5.2
+torch-fidelity==0.3.0
+scikit-image==0.25.2
+imageio==2.37.0
+tensorboard==2.20.0
