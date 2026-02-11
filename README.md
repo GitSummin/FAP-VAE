@@ -161,12 +161,13 @@ Notes:
 If you use this code, please cite the journal article (preferred). You may also cite the SSRN preprint if needed.
 
 ```bibtex
-@article{kwon2026fapvae_neurocomputing,
-  title   = {Frequency-Aware Priors for Variational Autoencoders under Class Imbalance},
-  author  = {Kwon, Soomin and Jo, Seongil and Kim, Jaeoh},
-  journal = {Neurocomputing},
-  year    = {2026},
-  note    = {Accepted for publication (in press). Preprint available on SSRN: https://ssrn.com/abstract=5588052},
+@article{kwon2026frequency,
+  title={Frequency-aware priors for variational autoencoders under class imbalance},
+  author={Kwon, Soomin and Jo, Seongil and Kim, Jaeoh},
+  journal={Neurocomputing},
+  pages={132967},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
 ---
